@@ -24,7 +24,7 @@ export function statusLabel(status: BadgeStatus): string {
 }
 
 export function statusClass(status: BadgeStatus): string {
-  return status.toLowerCase().replaceAll("_", "-");
+  return status.toLowerCase().replace(/_/g, "-");
 }
 
 export function isUnlocked(status: BadgeStatus): boolean {
