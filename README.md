@@ -1,174 +1,119 @@
 # OCB OSUNFEST — Product Holding Achievement Hub
 
-> **Trạng thái:** Bản dựng demo / reconstructed implementation  
-> **Mục tiêu:** Tái dựng giao diện và luồng trải nghiệm “Mảnh ghép OCB” dựa trên tài liệu yêu cầu hiện có. Đây **không phải source code gốc** của hệ thống OCB và chưa được kết nối với hệ thống nội bộ.
+> **Trạng thái:** Reconstructed demo implementation  
+> **Phạm vi:** Bản dựng giao diện React + TypeScript + Vite từ đặc tả dự án; không phải source code gốc của OCB và chưa kết nối hệ thống nội bộ.
 
-## 1. Tổng quan
+## Tổng quan
 
-OCB OSUNFEST Achievement Hub là giao diện demo gamification cho hành trình Product Holding của CBNV. Người dùng nhập Sale Code để xem trạng thái badge, mảnh ghép, huy hiệu tháng và huy hiệu thử thách.
+OCB OSUNFEST Achievement Hub mô phỏng trải nghiệm “Mảnh ghép OCB” cho hành trình Product Holding: tra cứu Sale Code, theo dõi mini badge, mảnh ghép, huy hiệu tháng, huy hiệu thử thách và các khung Silver / Gold / Diamond.
 
-Repository này được chuẩn bị làm nền tảng cho bản triển khai React + TypeScript + Vite. Các rule nghiệp vụ chưa được phê duyệt phải được giữ ở trạng thái cấu hình/chờ xác nhận, không tự suy diễn thành quy tắc production.
+Bản demo hiện chạy bằng dữ liệu mẫu ở frontend. Không nhập dữ liệu CBNV thật hoặc thông tin tài khoản/thẻ thật vào repository public này.
 
-## 2. Phạm vi bản demo
+## Chạy dự án
 
-- Giao diện responsive cho màn hình desktop và mobile.
-- Tra cứu bằng Sale Code demo: `OSF-PLUS-FULL-1111`.
-- Khu vực mảnh ghép OCB: mảnh đã mở hiển thị màu; mảnh chưa mở hiển thị grayscale và trạng thái khóa.
-- Hiển thị khung Silver / Gold / Diamond kể cả khi chưa đạt.
-- Huy hiệu tháng: danh mục đủ 12 tháng; dữ liệu artwork demo hiện chỉ mô phỏng tháng 11 đã mở.
-- Huy hiệu thử thách: cấu trúc danh mục 25 badge theo nhóm.
-- Các trạng thái hiển thị: `LOCKED`, `IN_PROGRESS`, `PENDING`, `ACHIEVED`, `UPGRADED`, `EXPIRED`, `NOT_APPLICABLE`, `PERIOD_CLOSED`.
-- Các tương tác demo và bản xem trước/in PDF (nếu được triển khai trong phiên bản hiện tại).
+Yêu cầu: Node.js 18+ và npm.
 
-**Lưu ý:** Sale Code demo chỉ dùng để kiểm thử giao diện. Không nhập Sale Code thật hoặc dữ liệu CBNV thật vào bản public này.
-
-## 3. Định hướng giao diện
-
-- Giữ tinh thần thiết kế OSUNFEST hiện có, không tự ý redesign toàn bộ.
-- Hero/background sử dụng ảnh gốc sắc nét, không blur và không phủ overlay quá nặng.
-- Các panel tra cứu và badge theo phong cách Liquid Glass, bảo đảm độ tương phản và khả năng đọc.
-- Bố cục desktop: khu vực tra cứu và mini badge ở bên trái; “Huy hiệu tháng” và “Huy hiệu thử thách” ở bên phải.
-- Badge hiển thị dạng lưới ngang, ưu tiên 5 badge mỗi hàng; có thể mở rộng hoặc cuộn để xem thêm.
-- Badge bị khóa vẫn phải nhìn thấy, dùng artwork grayscale/lock và mô tả điều kiện mở khóa.
-- Mảnh ghép có hiệu ứng floating nhẹ; không để hiệu ứng gây cản trở thao tác hoặc làm giảm khả năng đọc.
-
-## 4. Rule nghiệp vụ đã ghi nhận
-
-### OCB START
-
-Đối tượng: CBNV thử việc.
-
-- Nhóm sản phẩm: CASA, OMNI, Debit.
-- Bộ mini badge dự kiến gồm 3 badge tương ứng.
-- Điều kiện hoàn thành bộ START và điểm thưởng phải được xác nhận theo văn bản nghiệp vụ cuối cùng trước khi bật production.
-- START không mặc định được nhận huy hiệu tháng.
-
-### OCB PLUS
-
-Đối tượng: CBNV chính thức.
-
-- Nhóm sản phẩm: CASA, OMNI, Card, Savings.
-- Bộ mini badge dự kiến gồm 4 badge tương ứng.
-- Điều kiện hoàn thành PLUS và điểm thưởng/huy hiệu tháng cần được đối chiếu với rule đã phê duyệt trước khi bật production.
-
-### Các mini badge
-
-| Badge | Điều kiện đã ghi nhận |
-|---|---|
-| Tài khoản vững vàng | CASA không phải tài khoản nhận lương; số dư từ 100.000 VND |
-| Chủ động trên OMNI | Có ít nhất 1 giao dịch chuyển tiền, nạp tiền hoặc thanh toán hóa đơn |
-| Chi tiêu qua thẻ | START: Debit; PLUS: Debit/Credit |
-| Tích lũy tương lai | E-Savings/Flexi Savings từ 1.000.000 VND; áp dụng PLUS theo rule đã ghi nhận |
-
-### Huy hiệu tháng và thử thách
-
-- Danh mục huy hiệu tháng có đúng 12 tháng.
-- Artwork mockup hiện có đánh dấu tháng 11 là tháng đang mở; các tháng còn lại thể hiện trạng thái khóa theo thiết kế.
-- Danh mục thử thách gồm 25 badge, chia theo các nhóm Tài khoản, OMNI, Debit, Credit, Savings và các nhóm sưu tập/thử thách liên quan.
-- Không tự suy diễn điều kiện nhận Diamond hoặc các rule thử thách chưa được phê duyệt.
-
-### Khung Silver / Gold / Diamond
-
-Các mốc số tháng liên tiếp từng được đề xuất là cấu hình tham khảo, **chưa được xem là rule chính thức** nếu chưa có phê duyệt nghiệp vụ. Không hard-code các mốc này như điều kiện trao thưởng production.
-
-## 5. Kiến trúc và công nghệ dự kiến
-
-Bản dựng hướng tới:
-
-- React
-- TypeScript
-- Vite
-- CSS responsive
-- Tách riêng catalog badge, domain status, demo data và UI components
-
-Các lệnh dự kiến sau khi source code được bổ sung:
-
-```bash
+~~~bash
 npm install
 npm run dev
-```
+~~~
 
-Kiểm tra chất lượng (nếu đã được cấu hình trong package):
+Mở URL local được Vite hiển thị (mặc định http://localhost:5173).
 
-```bash
+Kiểm tra TypeScript và build production:
+
+~~~bash
 npm run typecheck
-npm run test
 npm run build
-```
+npm run preview
+~~~
 
-## 6. Cấu trúc thư mục dự kiến
+## Sale Code demo
 
-```text
+~~~text
+OSF-PLUS-FULL-1111
+~~~
+
+Mã này là fixture giả lập để xem giao diện. Các trạng thái mini badge, mảnh ghép, tháng 11 và thử thách không phản ánh quyền lợi của nhân viên thực tế.
+
+## Tính năng đang có
+
+- Responsive UI desktop/mobile theo hướng OCB OSUNFEST.
+- Tra cứu Sale Code demo; mã không hợp lệ hiển thị trạng thái không tìm thấy.
+- 4 mini badge: CASA, OMNI, Card, Savings.
+- Mảnh ghép hiển thị màu khi mở và grayscale khi khóa, có floating motion nhẹ.
+- Khung Silver / Gold / Diamond luôn hiển thị, trạng thái khóa trong demo.
+- Bộ sưu tập huy hiệu tháng gồm đủ 12 tháng; tháng 11 mở trong fixture demo.
+- Bộ sưu tập 25 huy hiệu thử thách thuộc 5 nhóm: Tài khoản, OMNI, Debit, Credit, Savings.
+- Hiển thị trạng thái ACHIEVED, LOCKED, IN_PROGRESS, PENDING, UPGRADED, EXPIRED, NOT_APPLICABLE và PERIOD_CLOSED.
+
+## Cấu trúc source
+
+~~~text
 .
+├── docs/
+│   ├── ASSET_IMPORT_GUIDE.md
+│   └── BUSINESS_RULES.md
 ├── public/
 │   └── assets/
+│       └── README.md
 ├── src/
-│   ├── components/
 │   ├── data/
+│   │   └── catalog.ts
 │   ├── domain/
+│   │   └── status.ts
 │   ├── services/
+│   │   └── demoRepository.ts
 │   ├── App.tsx
 │   ├── main.tsx
 │   └── styles.css
-├── docs/
-│   ├── BUSINESS_RULES.md
-│   └── ASSET_IMPORT_GUIDE.md
 ├── index.html
 ├── package.json
-└── README.md
-```
+├── tsconfig.json
+└── vite.config.ts
+~~~
 
-Cấu trúc này là định hướng tổ chức source; chỉ những file thực sự xuất hiện trong repository mới được xem là đã triển khai.
+## Rule nghiệp vụ
 
-## 7. Tình trạng asset
+Các rule đã ghi nhận được tổng hợp tại docs/BUSINESS_RULES.md. Một số điều kiện còn cần phê duyệt, bao gồm chi tiết cấp điểm, điều kiện đủ tháng, thử thách và mốc nâng hạng Silver / Gold / Diamond.
 
-Các artwork, ảnh nền và bộ badge gốc thuộc bộ tài liệu thiết kế OSUNFEST cần được nhập từ file nguồn có quyền sử dụng.
+Không coi fixture trong source là rule production. Trước khi kết nối dữ liệu thật cần có rule versioning, phê duyệt nghiệp vụ, kiểm soát thời điểm chốt dữ liệu, đối soát và audit trail.
 
-- Không thay artwork chính thức bằng hình minh họa tự tạo rồi gắn nhãn là asset OCB.
-- Nếu dùng SVG placeholder để dựng UI, phải ghi rõ đó là placeholder.
-- Khi bổ sung asset, giữ tên file dễ nhận biết, phân nhóm theo loại và cập nhật manifest/guide.
-- Không commit file ZIP/ảnh dung lượng lớn nếu chưa kiểm tra quyền chia sẻ, dung lượng và chính sách repository.
+## Asset
 
-## 8. Giới hạn và điều kiện trước production
+Hiện repository chưa chứa artwork gốc OSUNFEST. Giao diện đang dùng CSS, biểu tượng ký hiệu và placeholder để mô phỏng bố cục/trạng thái. Xem docs/ASSET_IMPORT_GUIDE.md trước khi thêm ảnh nền, mascot, puzzle, monthly badges, challenge badges hoặc tier frames chính thức.
 
-Bản demo **không**:
+Không được gắn nhãn hình placeholder là artwork OCB chính thức.
 
+## Giới hạn bản demo
+
+Bản demo không:
 - Kết nối OCB SSO hoặc hệ thống nhân sự.
-- Truy vấn dữ liệu tài khoản, thẻ, OMNI hoặc tiền gửi thực tế.
-- Xác minh quyền lợi CBNV từ hệ thống nguồn.
-- Phát hành điểm thưởng, huy hiệu hoặc quyền đổi quà thực.
-- Thay thế quy trình kiểm soát, đối soát hoặc phê duyệt nghiệp vụ.
+- Truy vấn dữ liệu CASA, OMNI, thẻ hoặc tiền gửi thực tế.
+- Xác minh quyền lợi nhân viên từ hệ thống nguồn.
+- Phát hành điểm, badge hoặc quyền đổi quà thực.
+- Thay thế quy trình kiểm soát, đối soát và phê duyệt nghiệp vụ.
 
-Trước khi production cần tối thiểu:
+## Trước khi production
 
-1. Phê duyệt Business Rules và versioning rule.
-2. Tích hợp xác thực/ủy quyền và API backend chính thức.
-3. Đối soát dữ liệu từ hệ thống nguồn; xác định thời điểm chốt dữ liệu.
+1. Phê duyệt đầy đủ Business Rules và versioning.
+2. Tích hợp SSO, backend và API được ủy quyền.
+3. Định nghĩa nguồn dữ liệu, độ trễ và thời điểm chốt.
 4. Chống cấp badge/điểm trùng lặp bằng idempotency.
-5. Audit log cho tra cứu, tính điều kiện và cấp thưởng.
-6. Kiểm thử bảo mật, phân quyền, tải và khả năng truy cập.
-7. Phê duyệt chính thức toàn bộ artwork và nội dung truyền thông.
+5. Lưu audit log cho tra cứu, tính điều kiện và cấp thưởng.
+6. Kiểm thử bảo mật, phân quyền, tải và accessibility.
+7. Phê duyệt artwork và quyền công khai tài sản thương hiệu.
 
-## 9. Bảo mật repository
+## Bảo mật repository public
 
-Repository public không được chứa:
-
-- `.env`, API key, token, mật khẩu hoặc thông tin đăng nhập.
+Không commit:
+- API key, token, mật khẩu, file .env hoặc thông tin đăng nhập.
 - Sale Code thật, mã nhân viên hoặc dữ liệu định danh CBNV.
 - Số dư, lịch sử giao dịch, dữ liệu tài khoản/thẻ hoặc dữ liệu khách hàng.
-- Dữ liệu nội bộ chưa được phép công khai.
-- Tài liệu hoặc artwork chưa được cấp quyền chia sẻ công khai.
+- Tài liệu nội bộ và artwork chưa được phép công khai.
 
-Nếu phát hiện thông tin nhạy cảm đã commit, cần thu hồi/rotate secret ngay; xóa file ở commit mới không bảo đảm xóa được lịch sử Git.
-
-## 10. Quy trình đóng góp
-
-1. Tạo branch cho từng thay đổi.
-2. Chỉ cập nhật rule sau khi có nguồn phê duyệt.
-3. Ghi rõ thay đổi UI, logic và asset trong commit message.
-4. Chạy typecheck, test và build trước khi merge.
-5. Không đưa dữ liệu thật vào fixture, screenshot hoặc test snapshot.
+Nếu secret đã được commit, cần thu hồi/rotate ngay. Xóa file trong commit mới không xóa secret khỏi lịch sử Git.
 
 ---
 
-**Disclaimer:** Đây là tài liệu mô tả phạm vi và định hướng của bản reconstructed demo. Không được hiểu là xác nhận hệ thống đã kết nối dữ liệu OCB hoặc các điều kiện thưởng đã được phê duyệt.
+**Disclaimer:** Đây là bản dựng demo được tái tạo từ đặc tả, không phải source code gốc hoặc hệ thống chính thức của OCB.
