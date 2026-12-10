@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "recoveredDate": "2026-12-10",
+  "files": [
+    {
+      "path": "design-assets/originals/backgrounds/backgroud-2.jpg",
+      "originalFilename": "backgroud-2.jpg",
+      "kind": "campaign-background",
+      "bytes": 1211031,
+      "sha256": "86407c7891622f206e1d3eacf6b5bc7da6036cf0c41673553b3e36adb9e142f5"
+    },
+    {
+      "path": "design-assets/originals/backgrounds/backgroud-3-prior.jpg",
+      "originalFilename": "backgroud-3-prior.jpg",
+      "kind": "campaign-background",
+      "bytes": 929910,
+      "sha256": "017637be36cf719feec5bdffe9d394969e65b4026be2b6b83cd8f38d1e99c9d8"
+    },
+    {
+      "path": "design-assets/originals/campaign/osunfest-quy-tac-tinh-diem-2026-05-21.png",
+      "originalFilename": "osunfest-quy-tac-tinh-diem-2026-05-21.png",
+      "kind": "campaign-poster",
+      "bytes": 2246940,
+      "sha256": "3730fcb2d6e021242f4b25e073cd16894ee3a30e8116278b338e39cf94dcac42"
+    },
+    {
+      "path": "design-assets/originals/campaign/osunfest-chang-2-2026-05-14.png",
+      "originalFilename": "osunfest-chang-2-2026-05-14.png",
+      "kind": "campaign-poster",
+      "bytes": 2213320,
+      "sha256": "847ed7089f3a4055c869d83ef7265458f4b2155e0e6ff207bf9fe1df607c87ba"
+    },
+    {
+      "path": "design-assets/references/manh-ghep-ocb-osunfest.png",
+      "originalFilename": "Mảnh ghép OCB OSUNFEST rực rỡ.png",
+      "kind": "generated-reference",
+      "bytes": 2129081,
+      "sha256": "841401125701e5a70980cbe187fd3bd600b2da6f8d2be61a1d4999ba27c7d23a"
+    },
+    {
+      "path": "design-assets/references/manh-ghep-ocb-sac-mau.png",
+      "originalFilename": "Mảnh ghép OCB rực rỡ sắc màu.png",
+      "kind": "generated-reference",
+      "bytes": 1892736,
+      "sha256": "6649983a60481733b460fde31476c2d2cc45454bbe79d4c3ac66e9334fc7cc55"
+    },
+    {
+      "path": "design-assets/references/bo-huy-hieu-thu-thach-osunfest.png",
+      "originalFilename": "Bộ Huy Hiệu Thử Thách OSUNFEST.png",
+      "kind": "generated-reference",
+      "bytes": 2279994,
+      "sha256": "b6a8f07977428d573ee7b05557c95d6177de3ce91f91b143c2d053708f87b805"
+    },
+    {
+      "path": "design-assets/concepts/osunfest_10_badges_contact_sheet.png",
+      "originalFilename": "osunfest_10_badges_contact_sheet.png",
+      "kind": "concept-contact-sheet",
+      "bytes": 1182507,
+      "sha256": "f3b0c8a0cda7409dc2340af297659c7010b44e435c91eb44a4f26b7976412276"
+    },
+    {
+      "path": "design-assets/concepts/OSUNFEST_10_Banking_Badge_Concepts.zip",
+      "originalFilename": "OSUNFEST_10_Banking_Badge_Concepts.zip",
+      "kind": "concept-archive",
+      "bytes": 1331368,
+      "sha256": "8083bbae25bc4faacf5bec180fc6fa05a0a6a201caa522a800f525fdea162118"
+    },
+    {
+      "path": "design-assets/concepts/badges/01_omni_starter.png",
+      "originalFilename": "01_omni_starter.png",
+      "kind": "concept-preview",
+      "bytes": 130222,
+      "sha256": "95114423f1ac66fd2ebf083d67b11a363eba44fb6e4783a0648df21a821fe660"
+    },
+    {
+      "path": "design-assets/concepts/badges/02_digital_explorer.png",
+      "originalFilename": "02_digital_explorer.png",
+      "kind": "concept-preview",
+      "bytes": 127276,
+      "sha256": "1063ad8c5ea40446a5ab543dcf468235b70280ddedfc0a65258ccc4e9b04181f"
+    },
+    {
+      "path": "design-assets/concepts/badges/03_card_challenger.png",
+      "originalFilename": "03_card_challenger.png",
+      "kind": "concept-preview",
+      "bytes": 133714,
+      "sha256": "d08d120f0dbdb3860b8f2d51cbae71c1c2ad6e18b3abe15d1186dc9cd30416d7"
+    },
+    {
+      "path": "design-assets/concepts/badges/04_cashless_hero.png",
+      "originalFilename": "04_cashless_hero.png",
+      "kind": "concept-preview",
+      "bytes": 132613,
+      "sha256": "a42a8a44327e7ac732ab5587598b1ca48453f587ffe36c894c8177c61ed8db5e"
+    },
+    {
+      "path": "design-assets/concepts/badges/05_savings_keeper.png",
+      "originalFilename": "05_savings_keeper.png",
+      "kind": "concept-preview",
+      "bytes": 130218,
+      "sha256": "e3a59dd393f9dc7fac8b1c323a1278a27ea39d9ffd8bdddba82cab446abd0715"
+    },
+    {
+      "path": "design-assets/concepts/badges/06_challenge_completer.png",
+      "originalFilename": "06_challenge_completer.png",
+      "kind": "concept-preview",
+      "bytes": 133929,
+      "sha256": "d61fbb96af857c47e2836764c55583aab8c0fe03bd9e7a48b8874334e5bda7c9"
+    },
+    {
+      "path": "design-assets/concepts/badges/07_product_explorer.png",
+      "originalFilename": "07_product_explorer.png",
+      "kind": "concept-preview",
+      "bytes": 134086,
+      "sha256": "2d53278c9dc2ab00d84740e80c12630bf43ae21a90d5c7d83f95af2ab8f4a7ca"
+    },
+    {
+      "path": "design-assets/concepts/badges/08_banking_know_how.png",
+      "originalFilename": "08_banking_know_how.png",
+      "kind": "concept-preview",
+      "bytes": 128889,
+      "sha256": "adb9a6d2f65678f363dffc52317fb8683c9b23bc32d56e8215fd44e7ec92c27b"
+    },
+    {
+      "path": "design-assets/concepts/badges/09_osunfest_spreader.png",
+      "originalFilename": "09_osunfest_spreader.png",
+      "kind": "concept-preview",
+      "bytes": 135430,
+      "sha256": "2514eb819d5163bec122ae8cddb9e15fa88bc81caf52d45601a360624a99a1d0"
+    },
+    {
+      "path": "design-assets/concepts/badges/10_osunfest_champion.png",
+      "originalFilename": "10_osunfest_champion.png",
+      "kind": "concept-preview",
+      "bytes": 142454,
+      "sha256": "02842c2fe5640b5d62d18eecf1f5ebbb01ffd588e8f796217b51e3ee3ada74f7"
+    },
+    {
+      "path": "design-assets/concepts/badges/README.txt",
+      "originalFilename": "README.txt",
+      "kind": "concept-readme",
+      "bytes": 1279,
+      "sha256": "b9718245ec1f83fcf67503ffe5896f48996c5d8f0732508d71533085786a2e1c"
+    }
+  ]
+}

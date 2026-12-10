@@ -1,0 +1,342 @@
+{
+  "version": 2,
+  "boardsAreReferenceOnly": true,
+  "assets": [
+    {
+      "badgeId": "PIECE_CASA",
+      "artworkUrl": "assets/product-v3/PROD_CASA.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/A.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "PIECE_OMNI",
+      "artworkUrl": "assets/product-v3/PROD_OMNI.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/A.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "PIECE_DEBIT",
+      "artworkUrl": "assets/product-v3/PROD_DEBIT.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/A.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "PIECE_CREDIT",
+      "artworkUrl": "assets/product-v3/PROD_CREDIT.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/A.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "PIECE_SAVINGS",
+      "artworkUrl": "assets/product-v3/PROD_SAVINGS.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/A.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "BUNDLE_START",
+      "artworkUrl": "assets/product-v3/BUNDLE_START.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/B.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "BUNDLE_PLUS",
+      "artworkUrl": "assets/product-v3/BUNDLE_PLUS.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/B.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MINI_CASA",
+      "artworkUrl": "assets/product-v3/MINI_CASA_HIRES.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/C.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MINI_OMNI",
+      "artworkUrl": "assets/product-v3/MINI_OMNI_HIRES.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/C.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MINI_CARD",
+      "artworkUrl": "assets/product-v3/MINI_CARD_HIRES.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/C.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MINI_SAVINGS",
+      "artworkUrl": "assets/product-v3/MINI_SAVINGS_HIRES.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/C.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_01",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_02",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_03",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_04",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_05",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_06",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_07",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_08",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_09",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_10",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_11",
+      "artworkUrl": "assets/product-v3/OCB_PLUS_11.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_12",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_01",
+      "artworkUrl": "assets/product-v3/CHALLENGE_01.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_02",
+      "artworkUrl": "assets/product-v3/CHALLENGE_02.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_03",
+      "artworkUrl": "assets/product-v3/CHALLENGE_03.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_04",
+      "artworkUrl": "assets/product-v3/CHALLENGE_04.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_05",
+      "artworkUrl": "assets/product-v3/CHALLENGE_05.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_06",
+      "artworkUrl": "assets/product-v3/CHALLENGE_06.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_07",
+      "artworkUrl": "assets/product-v3/CHALLENGE_07.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_08",
+      "artworkUrl": "assets/product-v3/CHALLENGE_08.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_09",
+      "artworkUrl": "assets/product-v3/CHALLENGE_09.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_10",
+      "artworkUrl": "assets/product-v3/CHALLENGE_10.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_11",
+      "artworkUrl": "assets/product-v3/CHALLENGE_11.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_12",
+      "artworkUrl": "assets/product-v3/CHALLENGE_12.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_13",
+      "artworkUrl": "assets/product-v3/CHALLENGE_13.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_14",
+      "artworkUrl": "assets/product-v3/CHALLENGE_14.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_15",
+      "artworkUrl": "assets/product-v3/CHALLENGE_15.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_16",
+      "artworkUrl": "assets/product-v3/CHALLENGE_16.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_17",
+      "artworkUrl": "assets/product-v3/CHALLENGE_17.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_18",
+      "artworkUrl": "assets/product-v3/CHALLENGE_18.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_19",
+      "artworkUrl": "assets/product-v3/CHALLENGE_19.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_20",
+      "artworkUrl": "assets/product-v3/CHALLENGE_20.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_21",
+      "artworkUrl": "assets/product-v3/CHALLENGE_21.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_22",
+      "artworkUrl": "assets/product-v3/CHALLENGE_22.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_23",
+      "artworkUrl": "assets/product-v3/CHALLENGE_23.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_24",
+      "artworkUrl": "assets/product-v3/CHALLENGE_24.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_25",
+      "artworkUrl": "assets/product-v3/CHALLENGE_25.png",
+      "status": "provided_design",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    }
+  ]
+}

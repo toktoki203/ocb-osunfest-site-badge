@@ -1,0 +1,1017 @@
+{
+  "version": "2.0-draft",
+  "mode": "DEMO",
+  "programmeYear": null,
+  "demoPeriod": "2026-11",
+  "badges": [
+    {
+      "id": "PIECE_CASA",
+      "title": "Tài khoản thanh toán",
+      "family": "A",
+      "rule": "Hoàn thành tiêu chí sản phẩm và được đối soát. Điều kiện sở hữu hay hành vi giao dịch đang chờ phê duyệt.",
+      "ruleId": "RULE_PIECE_CASA",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/PROD_CASA.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "once",
+      "product": "CASA"
+    },
+    {
+      "id": "PIECE_OMNI",
+      "title": "OMNI",
+      "family": "A",
+      "rule": "Hoàn thành tiêu chí sản phẩm và được đối soát. Điều kiện sở hữu hay hành vi giao dịch đang chờ phê duyệt.",
+      "ruleId": "RULE_PIECE_OMNI",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/PROD_OMNI.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "once",
+      "product": "OMNI"
+    },
+    {
+      "id": "PIECE_DEBIT",
+      "title": "Thẻ Debit",
+      "family": "A",
+      "rule": "Hoàn thành tiêu chí sản phẩm và được đối soát. Điều kiện sở hữu hay hành vi giao dịch đang chờ phê duyệt.",
+      "ruleId": "RULE_PIECE_DEBIT",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/PROD_DEBIT.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "once",
+      "product": "DEBIT"
+    },
+    {
+      "id": "PIECE_CREDIT",
+      "title": "Thẻ Credit",
+      "family": "A",
+      "rule": "Hoàn thành tiêu chí sản phẩm và được đối soát. Điều kiện sở hữu hay hành vi giao dịch đang chờ phê duyệt.",
+      "ruleId": "RULE_PIECE_CREDIT",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/PROD_CREDIT.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "PLUS"
+      ],
+      "cadence": "once",
+      "product": "CREDIT"
+    },
+    {
+      "id": "PIECE_SAVINGS",
+      "title": "Tiền gửi tiết kiệm",
+      "family": "A",
+      "rule": "Hoàn thành tiêu chí sản phẩm và được đối soát. Điều kiện sở hữu hay hành vi giao dịch đang chờ phê duyệt.",
+      "ruleId": "RULE_PIECE_SAVINGS",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/PROD_SAVINGS.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "PLUS"
+      ],
+      "cadence": "once",
+      "product": "SAVINGS"
+    },
+    {
+      "id": "BUNDLE_START",
+      "title": "OCB START hoàn thành",
+      "family": "B",
+      "rule": "Được xác nhận đủ 3 mảnh CASA + OMNI + Debit. Chỉ cấp một lần; tiêu chí từng mảnh chờ phê duyệt.",
+      "ruleId": "RULE_BUNDLE_START",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/BUNDLE_START.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START"
+      ],
+      "cadence": "once",
+      "dependencies": [
+        "PIECE_CASA",
+        "PIECE_OMNI",
+        "PIECE_DEBIT"
+      ]
+    },
+    {
+      "id": "BUNDLE_PLUS",
+      "title": "OCB PLUS trọn bộ",
+      "family": "B",
+      "rule": "Hoàn thành gói PLUS đã được phê duyệt. Cách tính Debit/Credit và yêu cầu tiền gửi chưa chốt.",
+      "ruleId": "RULE_BUNDLE_PLUS",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/BUNDLE_PLUS.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "PLUS"
+      ],
+      "cadence": "once"
+    },
+    {
+      "id": "MINI_CASA",
+      "title": "Tài khoản vững vàng",
+      "family": "C",
+      "rule": "Dự kiến: CASA khác tài khoản chi lương, số dư từ 100.000đ. Chờ chốt thời gian duy trì và phương pháp xác định.",
+      "ruleId": "RULE_MINI_CASA",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/MINI_CASA_HIRES.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "monthly",
+      "product": "CASA"
+    },
+    {
+      "id": "MINI_OMNI",
+      "title": "Chủ động trên OMNI",
+      "family": "C",
+      "rule": "Dự kiến: ít nhất 1 chuyển tiền, nạp tiền hoặc thanh toán hóa đơn hợp lệ trong tháng. Danh sách giao dịch hợp lệ chờ phê duyệt.",
+      "ruleId": "RULE_MINI_OMNI",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/MINI_OMNI_HIRES.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "monthly",
+      "product": "OMNI"
+    },
+    {
+      "id": "MINI_CARD",
+      "title": "Chi tiêu qua thẻ",
+      "family": "C",
+      "rule": "START: dự kiến ít nhất 1 giao dịch Debit/tháng. PLUS: cách tính Debit/Credit đang chờ phê duyệt.",
+      "ruleId": "RULE_MINI_CARD",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/MINI_CARD_HIRES.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "monthly",
+      "product": "DEBIT"
+    },
+    {
+      "id": "MINI_SAVINGS",
+      "title": "Tích lũy tương lai",
+      "family": "C",
+      "rule": "Dự kiến: tiền gửi E-Savings/Flexi Savings từ 1.000.000đ theo giao dịch hợp lệ được phê duyệt.",
+      "ruleId": "RULE_MINI_SAVINGS",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/MINI_SAVINGS_HIRES.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "PLUS"
+      ],
+      "cadence": "monthly",
+      "product": "SAVINGS"
+    },
+    {
+      "id": "MEDAL_01",
+      "title": "Huy chương tháng 01",
+      "family": "D",
+      "rule": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt.",
+      "ruleId": "RULE_MEDAL_01",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": null,
+      "assetStatus": "awaiting_individual_artwork",
+      "isSecret": false,
+      "packages": [
+        "PLUS"
+      ],
+      "cadence": "monthly",
+      "month": 1,
+      "artworkStatus": "locked",
+      "dependencies": [
+        "MINI_CASA",
+        "MINI_OMNI",
+        "MINI_CARD",
+        "MINI_SAVINGS"
+      ]
+    },
+    {
+      "id": "MEDAL_02",
+      "title": "Huy chương tháng 02",
+      "family": "D",
+      "rule": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt.",
+      "ruleId": "RULE_MEDAL_02",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": null,
+      "assetStatus": "awaiting_individual_artwork",
+      "isSecret": false,
+      "packages": [
+        "PLUS"
+      ],
+      "cadence": "monthly",
+      "month": 2,
+      "artworkStatus": "locked",
+      "dependencies": [
+        "MINI_CASA",
+        "MINI_OMNI",
+        "MINI_CARD",
+        "MINI_SAVINGS"
+      ]
+    },
+    {
+      "id": "MEDAL_03",
+      "title": "Huy chương tháng 03",
+      "family": "D",
+      "rule": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt.",
+      "ruleId": "RULE_MEDAL_03",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": null,
+      "assetStatus": "awaiting_individual_artwork",
+      "isSecret": false,
+      "packages": [
+        "PLUS"
+      ],
+      "cadence": "monthly",
+      "month": 3,
+      "artworkStatus": "locked",
+      "dependencies": [
+        "MINI_CASA",
+        "MINI_OMNI",
+        "MINI_CARD",
+        "MINI_SAVINGS"
+      ]
+    },
+    {
+      "id": "MEDAL_04",
+      "title": "Huy chương tháng 04",
+      "family": "D",
+      "rule": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt.",
+      "ruleId": "RULE_MEDAL_04",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": null,
+      "assetStatus": "awaiting_individual_artwork",
+      "isSecret": false,
+      "packages": [
+        "PLUS"
+      ],
+      "cadence": "monthly",
+      "month": 4,
+      "artworkStatus": "locked",
+      "dependencies": [
+        "MINI_CASA",
+        "MINI_OMNI",
+        "MINI_CARD",
+        "MINI_SAVINGS"
+      ]
+    },
+    {
+      "id": "MEDAL_05",
+      "title": "Huy chương tháng 05",
+      "family": "D",
+      "rule": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt.",
+      "ruleId": "RULE_MEDAL_05",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": null,
+      "assetStatus": "awaiting_individual_artwork",
+      "isSecret": false,
+      "packages": [
+        "PLUS"
+      ],
+      "cadence": "monthly",
+      "month": 5,
+      "artworkStatus": "locked",
+      "dependencies": [
+        "MINI_CASA",
+        "MINI_OMNI",
+        "MINI_CARD",
+        "MINI_SAVINGS"
+      ]
+    },
+    {
+      "id": "MEDAL_06",
+      "title": "Huy chương tháng 06",
+      "family": "D",
+      "rule": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt.",
+      "ruleId": "RULE_MEDAL_06",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": null,
+      "assetStatus": "awaiting_individual_artwork",
+      "isSecret": false,
+      "packages": [
+        "PLUS"
+      ],
+      "cadence": "monthly",
+      "month": 6,
+      "artworkStatus": "locked",
+      "dependencies": [
+        "MINI_CASA",
+        "MINI_OMNI",
+        "MINI_CARD",
+        "MINI_SAVINGS"
+      ]
+    },
+    {
+      "id": "MEDAL_07",
+      "title": "Huy chương tháng 07",
+      "family": "D",
+      "rule": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt.",
+      "ruleId": "RULE_MEDAL_07",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": null,
+      "assetStatus": "awaiting_individual_artwork",
+      "isSecret": false,
+      "packages": [
+        "PLUS"
+      ],
+      "cadence": "monthly",
+      "month": 7,
+      "artworkStatus": "locked",
+      "dependencies": [
+        "MINI_CASA",
+        "MINI_OMNI",
+        "MINI_CARD",
+        "MINI_SAVINGS"
+      ]
+    },
+    {
+      "id": "MEDAL_08",
+      "title": "Huy chương tháng 08",
+      "family": "D",
+      "rule": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt.",
+      "ruleId": "RULE_MEDAL_08",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": null,
+      "assetStatus": "awaiting_individual_artwork",
+      "isSecret": false,
+      "packages": [
+        "PLUS"
+      ],
+      "cadence": "monthly",
+      "month": 8,
+      "artworkStatus": "locked",
+      "dependencies": [
+        "MINI_CASA",
+        "MINI_OMNI",
+        "MINI_CARD",
+        "MINI_SAVINGS"
+      ]
+    },
+    {
+      "id": "MEDAL_09",
+      "title": "Huy chương tháng 09",
+      "family": "D",
+      "rule": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt.",
+      "ruleId": "RULE_MEDAL_09",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": null,
+      "assetStatus": "awaiting_individual_artwork",
+      "isSecret": false,
+      "packages": [
+        "PLUS"
+      ],
+      "cadence": "monthly",
+      "month": 9,
+      "artworkStatus": "locked",
+      "dependencies": [
+        "MINI_CASA",
+        "MINI_OMNI",
+        "MINI_CARD",
+        "MINI_SAVINGS"
+      ]
+    },
+    {
+      "id": "MEDAL_10",
+      "title": "Huy chương tháng 10",
+      "family": "D",
+      "rule": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt.",
+      "ruleId": "RULE_MEDAL_10",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": null,
+      "assetStatus": "awaiting_individual_artwork",
+      "isSecret": false,
+      "packages": [
+        "PLUS"
+      ],
+      "cadence": "monthly",
+      "month": 10,
+      "artworkStatus": "locked",
+      "dependencies": [
+        "MINI_CASA",
+        "MINI_OMNI",
+        "MINI_CARD",
+        "MINI_SAVINGS"
+      ]
+    },
+    {
+      "id": "MEDAL_11",
+      "title": "Huy chương tháng 11",
+      "family": "D",
+      "rule": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt.",
+      "ruleId": "RULE_MEDAL_11",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/OCB_PLUS_11.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "PLUS"
+      ],
+      "cadence": "monthly",
+      "month": 11,
+      "artworkStatus": "active",
+      "dependencies": [
+        "MINI_CASA",
+        "MINI_OMNI",
+        "MINI_CARD",
+        "MINI_SAVINGS"
+      ]
+    },
+    {
+      "id": "MEDAL_12",
+      "title": "Huy chương tháng 12",
+      "family": "D",
+      "rule": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt.",
+      "ruleId": "RULE_MEDAL_12",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": null,
+      "assetStatus": "awaiting_individual_artwork",
+      "isSecret": false,
+      "packages": [
+        "PLUS"
+      ],
+      "cadence": "monthly",
+      "month": 12,
+      "artworkStatus": "locked",
+      "dependencies": [
+        "MINI_CASA",
+        "MINI_OMNI",
+        "MINI_CARD",
+        "MINI_SAVINGS"
+      ]
+    },
+    {
+      "id": "CH_01",
+      "title": "Duy trì số dư",
+      "family": "E",
+      "rule": "Thử thách Tài khoản thanh toán: duy trì số dư. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_01",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_01.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "CASA",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_02",
+      "title": "Số dư tích cực",
+      "family": "E",
+      "rule": "Thử thách Tài khoản thanh toán: số dư tích cực. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_02",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_02.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "CASA",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_03",
+      "title": "Gia tăng dòng tiền",
+      "family": "E",
+      "rule": "Thử thách Tài khoản thanh toán: gia tăng dòng tiền. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_03",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_03.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "CASA",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_04",
+      "title": "Tài khoản gắn kết",
+      "family": "E",
+      "rule": "Thử thách Tài khoản thanh toán: tài khoản gắn kết. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_04",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_04.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "CASA",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_05",
+      "title": "Tài khoản ổn định",
+      "family": "E",
+      "rule": "Thử thách Tài khoản thanh toán: tài khoản ổn định. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_05",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_05.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "CASA",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_06",
+      "title": "Chuyển khoản đều đặn",
+      "family": "E",
+      "rule": "Thử thách OMNI: chuyển khoản đều đặn. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_06",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_06.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "OMNI",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_07",
+      "title": "Thanh toán hóa đơn",
+      "family": "E",
+      "rule": "Thử thách OMNI: thanh toán hóa đơn. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_07",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_07.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "OMNI",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_08",
+      "title": "Nạp tiền chủ động",
+      "family": "E",
+      "rule": "Thử thách OMNI: nạp tiền chủ động. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_08",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_08.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "OMNI",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_09",
+      "title": "Khám phá tiện ích OMNI",
+      "family": "E",
+      "rule": "Thử thách OMNI: khám phá tiện ích omni. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_09",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_09.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "OMNI",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_10",
+      "title": "Kết nối mọi người",
+      "family": "E",
+      "rule": "Thử thách OMNI: kết nối mọi người. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_10",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_10.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "OMNI",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_11",
+      "title": "Chuyên gia không chạm",
+      "family": "E",
+      "rule": "Thử thách Thẻ Debit: chuyên gia không chạm. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_11",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_11.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "DEBIT",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_12",
+      "title": "Nội trợ thông thái",
+      "family": "E",
+      "rule": "Thử thách Thẻ Debit: nội trợ thông thái. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_12",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_12.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "DEBIT",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_13",
+      "title": "Tín đồ ẩm thực",
+      "family": "E",
+      "rule": "Thử thách Thẻ Debit: tín đồ ẩm thực. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_13",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_13.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "DEBIT",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_14",
+      "title": "Mua sắm trực tuyến",
+      "family": "E",
+      "rule": "Thử thách Thẻ Debit: mua sắm trực tuyến. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_14",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_14.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "DEBIT",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_15",
+      "title": "Chi tiêu đều đặn",
+      "family": "E",
+      "rule": "Thử thách Thẻ Debit: chi tiêu đều đặn. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_15",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_15.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "DEBIT",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_16",
+      "title": "Chủ động với thẻ tín dụng",
+      "family": "E",
+      "rule": "Thử thách Thẻ Credit: chủ động với thẻ tín dụng. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_16",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_16.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "CREDIT",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_17",
+      "title": "Mua sắm bằng thẻ tín dụng",
+      "family": "E",
+      "rule": "Thử thách Thẻ Credit: mua sắm bằng thẻ tín dụng. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_17",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_17.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "CREDIT",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_18",
+      "title": "Ẩm thực cùng OCB",
+      "family": "E",
+      "rule": "Thử thách Thẻ Credit: ẩm thực cùng ocb. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_18",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_18.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "CREDIT",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_19",
+      "title": "Trải nghiệm đa ngành hàng",
+      "family": "E",
+      "rule": "Thử thách Thẻ Credit: trải nghiệm đa ngành hàng. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_19",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_19.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "CREDIT",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_20",
+      "title": "Thanh toán dư nợ đúng hạn",
+      "family": "E",
+      "rule": "Thử thách Thẻ Credit: thanh toán dư nợ đúng hạn. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_20",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_20.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "CREDIT",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_21",
+      "title": "Tích tiểu thành đại",
+      "family": "E",
+      "rule": "Thử thách Tiền gửi tiết kiệm: tích tiểu thành đại. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_21",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_21.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "SAVINGS",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_22",
+      "title": "Nâng mức tích lũy",
+      "family": "E",
+      "rule": "Thử thách Tiền gửi tiết kiệm: nâng mức tích lũy. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_22",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_22.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "SAVINGS",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_23",
+      "title": "Duy trì tiền gửi",
+      "family": "E",
+      "rule": "Thử thách Tiền gửi tiết kiệm: duy trì tiền gửi. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_23",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_23.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "SAVINGS",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_24",
+      "title": "Gửi tiết kiệm đều đặn",
+      "family": "E",
+      "rule": "Thử thách Tiền gửi tiết kiệm: gửi tiết kiệm đều đặn. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_24",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_24.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "SAVINGS",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    },
+    {
+      "id": "CH_25",
+      "title": "Tiết kiệm bền vững",
+      "family": "E",
+      "rule": "Thử thách Tiền gửi tiết kiệm: tiết kiệm bền vững. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt.",
+      "ruleId": "RULE_CH_25",
+      "approvalStatus": "pending_approval",
+      "ruleVersion": 1,
+      "art": "assets/product-v3/CHALLENGE_25.png",
+      "assetStatus": "provided_design",
+      "isSecret": false,
+      "packages": [
+        "START",
+        "PLUS"
+      ],
+      "cadence": "configured",
+      "product": "SAVINGS",
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "eligibilityApprovalStatus": "pending_approval"
+    }
+  ]
+}

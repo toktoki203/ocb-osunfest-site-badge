@@ -1,33 +1,27 @@
-# Asset Import Guide
+# Hướng dẫn sử dụng và cập nhật asset
 
-## Nguyên tắc
+## Asset hiện có
 
-Repository hiện chỉ có placeholder CSS/UI, chưa chứa artwork gốc OSUNFEST. Không được gắn nhãn placeholder là tài sản thương hiệu chính thức.
+Source v23 đã có đầy đủ **84 file ảnh/biểu tượng đang lưu trong source**, bao gồm hero desktop/mobile, các mảnh sản phẩm, bộ START/PLUS, mini badge, huy chương tháng, thử thách, khung, bản HIRES và design board. Xem [danh mục](ASSET_CATALOG.md).
 
-## Asset cần nhập
+Ứng dụng dùng đường dẫn tương đối `assets/...` tính từ `dist/index.html`. Giữ file chạy tại `dist/assets/`; material bổ sung nằm trong `design-assets/` ở cấp repository và chưa tự động đưa vào giao diện.
 
-Khi có file gốc được cấp quyền sử dụng, có thể tổ chức theo cấu trúc:
+## Thay hoặc thêm một artwork
 
-- public/assets/background/ — ảnh nền desktop/mobile.
-- public/assets/puzzle/ — artwork mảnh ghép.
-- public/assets/monthly/ — 12 huy hiệu tháng.
-- public/assets/challenges/ — 25 huy hiệu thử thách.
-- public/assets/frames/ — Silver, Gold, Diamond.
-- public/assets/mascot/ — mascot OSUNFEST được duyệt.
+1. Thêm file vào nhóm phù hợp trong `dist/assets/`, giữ tên rõ ràng và không có dấu cách.
+2. Cập nhật `dist/catalog.mjs` nếu thay artwork của catalog A–E. Các mapping chi tiết khác nằm trong `dist/data/product-artwork.json`, `dist/app.js`, `dist/honors.mjs` và `dist/legacy.mjs`.
+3. Chạy `npm run export:data` để đồng bộ ba JSON tích hợp.
+4. Chạy `npm run check` rồi kiểm tra ảnh, trạng thái màu/xám, khung và xuất PNG trên trình duyệt.
+5. Chạy `npm run build` để tạo lại bản triển khai.
 
-## Quy tắc file
+Không đổi tên hoặc xóa ảnh dựa chỉ trên catalog A–E: bộ xuất bảng vinh danh, bộ sưu tập cũ và các reference board có mapping riêng.
 
-- Giữ file gốc, không ghi đè bản nguồn.
-- Dùng tên file rõ ràng, không dấu, có nhóm và số thứ tự.
-- Ưu tiên WebP/AVIF cho ảnh web sau khi giữ lại bản gốc chất lượng cao.
-- Kiểm tra kích thước, tỷ lệ, độ trong suốt và vùng an toàn.
-- Không commit asset nội bộ/chưa được phép công khai vào repository public.
-- Với asset lớn, cân nhắc Git LFS hoặc kho lưu trữ được tổ chức phê duyệt.
+## Vai trò các nhóm
 
-## Thay placeholder
+- `product-v3/`: 60 PNG, gồm bản thường và HIRES. Catalog runtime dùng bản HIRES ở một số mini/monthly badge.
+- `boards/`: sáu design board nguyên tấm; giữ làm tham chiếu thiết kế.
+- PNG/SVG ring và các WebP ở cấp `assets/`: vẫn thuộc source gốc và có thể được sử dụng bởi collection/legacy/export.
+- `design-assets/originals/`: background và poster đã thu hồi nguyên bản.
+- `design-assets/references/` và `concepts/`: hình tham khảo, không tự thay thế artwork hoặc điều kiện nghiệp vụ của ứng dụng.
 
-Sau khi import, cập nhật catalog và CSS/component tương ứng. Kiểm tra desktop/mobile, độ sắc nét, tương phản của trạng thái locked/grayscale và quyền hiển thị của artwork.
-
-## Chưa có asset gốc?
-
-Giữ nguyên CSS artwork demo hiện tại. Không tạo hình giả có logo/mascot OCB rồi trình bày như artwork chính thức.
+Các huy chương tháng khác tháng 11 vẫn được giữ khóa trong catalog v23 dù có file thiết kế trong thư mục. Có file ảnh không đồng nghĩa badge được mở hoặc người dùng đã đạt điều kiện.
