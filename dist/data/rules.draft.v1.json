@@ -1,0 +1,994 @@
+{
+  "version": 1,
+  "mode": "DRAFT_NOT_EXECUTABLE",
+  "rules": [
+    {
+      "ruleId": "RULE_PIECE_CASA",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "once",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Hoàn thành tiêu chí sản phẩm và được đối soát. Điều kiện sở hữu hay hành vi giao dịch đang chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_PIECE_OMNI",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "once",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Hoàn thành tiêu chí sản phẩm và được đối soát. Điều kiện sở hữu hay hành vi giao dịch đang chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_PIECE_DEBIT",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "once",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Hoàn thành tiêu chí sản phẩm và được đối soát. Điều kiện sở hữu hay hành vi giao dịch đang chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_PIECE_CREDIT",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "once",
+      "eligiblePackages": [
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Hoàn thành tiêu chí sản phẩm và được đối soát. Điều kiện sở hữu hay hành vi giao dịch đang chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_PIECE_SAVINGS",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "once",
+      "eligiblePackages": [
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Hoàn thành tiêu chí sản phẩm và được đối soát. Điều kiện sở hữu hay hành vi giao dịch đang chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_BUNDLE_START",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": {
+        "op": "all_verified",
+        "badgeIds": [
+          "PIECE_CASA",
+          "PIECE_OMNI",
+          "PIECE_DEBIT"
+        ]
+      },
+      "window": "once",
+      "eligiblePackages": [
+        "START"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Được xác nhận đủ 3 mảnh CASA + OMNI + Debit. Chỉ cấp một lần; tiêu chí từng mảnh chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_BUNDLE_PLUS",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "once",
+      "eligiblePackages": [
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Hoàn thành gói PLUS đã được phê duyệt. Cách tính Debit/Credit và yêu cầu tiền gửi chưa chốt."
+    },
+    {
+      "ruleId": "RULE_MINI_CASA",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": {
+        "metric": "eligible_non_payroll_balance_vnd",
+        "op": "gte",
+        "value": 100000,
+        "duration": null,
+        "snapshotMethod": null
+      },
+      "window": "monthly",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Dự kiến: CASA khác tài khoản chi lương, số dư từ 100.000đ. Chờ chốt thời gian duy trì và phương pháp xác định."
+    },
+    {
+      "ruleId": "RULE_MINI_OMNI",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": {
+        "metric": "eligible_omni_transactions",
+        "op": "gte",
+        "value": 1,
+        "eligibleTypes": [
+          "transfer",
+          "top_up",
+          "bill_payment"
+        ]
+      },
+      "window": "monthly",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Dự kiến: ít nhất 1 chuyển tiền, nạp tiền hoặc thanh toán hóa đơn hợp lệ trong tháng. Danh sách giao dịch hợp lệ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_MINI_CARD",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": {
+        "START": {
+          "metric": "eligible_debit_transactions",
+          "op": "gte",
+          "value": 1
+        },
+        "PLUS": null
+      },
+      "window": "monthly",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "START: dự kiến ít nhất 1 giao dịch Debit/tháng. PLUS: cách tính Debit/Credit đang chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_MINI_SAVINGS",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": {
+        "metric": "eligible_esavings_or_flexi_deposit_vnd",
+        "op": "gte",
+        "value": 1000000
+      },
+      "window": "monthly",
+      "eligiblePackages": [
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Dự kiến: tiền gửi E-Savings/Flexi Savings từ 1.000.000đ theo giao dịch hợp lệ được phê duyệt."
+    },
+    {
+      "ruleId": "RULE_MEDAL_01",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": {
+        "op": "all_verified_same_period",
+        "package": "PLUS",
+        "badgeIds": [
+          "MINI_CASA",
+          "MINI_OMNI",
+          "MINI_CARD",
+          "MINI_SAVINGS"
+        ]
+      },
+      "window": "monthly",
+      "eligiblePackages": [
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_MEDAL_02",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": {
+        "op": "all_verified_same_period",
+        "package": "PLUS",
+        "badgeIds": [
+          "MINI_CASA",
+          "MINI_OMNI",
+          "MINI_CARD",
+          "MINI_SAVINGS"
+        ]
+      },
+      "window": "monthly",
+      "eligiblePackages": [
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_MEDAL_03",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": {
+        "op": "all_verified_same_period",
+        "package": "PLUS",
+        "badgeIds": [
+          "MINI_CASA",
+          "MINI_OMNI",
+          "MINI_CARD",
+          "MINI_SAVINGS"
+        ]
+      },
+      "window": "monthly",
+      "eligiblePackages": [
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_MEDAL_04",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": {
+        "op": "all_verified_same_period",
+        "package": "PLUS",
+        "badgeIds": [
+          "MINI_CASA",
+          "MINI_OMNI",
+          "MINI_CARD",
+          "MINI_SAVINGS"
+        ]
+      },
+      "window": "monthly",
+      "eligiblePackages": [
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_MEDAL_05",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": {
+        "op": "all_verified_same_period",
+        "package": "PLUS",
+        "badgeIds": [
+          "MINI_CASA",
+          "MINI_OMNI",
+          "MINI_CARD",
+          "MINI_SAVINGS"
+        ]
+      },
+      "window": "monthly",
+      "eligiblePackages": [
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_MEDAL_06",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": {
+        "op": "all_verified_same_period",
+        "package": "PLUS",
+        "badgeIds": [
+          "MINI_CASA",
+          "MINI_OMNI",
+          "MINI_CARD",
+          "MINI_SAVINGS"
+        ]
+      },
+      "window": "monthly",
+      "eligiblePackages": [
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_MEDAL_07",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": {
+        "op": "all_verified_same_period",
+        "package": "PLUS",
+        "badgeIds": [
+          "MINI_CASA",
+          "MINI_OMNI",
+          "MINI_CARD",
+          "MINI_SAVINGS"
+        ]
+      },
+      "window": "monthly",
+      "eligiblePackages": [
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_MEDAL_08",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": {
+        "op": "all_verified_same_period",
+        "package": "PLUS",
+        "badgeIds": [
+          "MINI_CASA",
+          "MINI_OMNI",
+          "MINI_CARD",
+          "MINI_SAVINGS"
+        ]
+      },
+      "window": "monthly",
+      "eligiblePackages": [
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_MEDAL_09",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": {
+        "op": "all_verified_same_period",
+        "package": "PLUS",
+        "badgeIds": [
+          "MINI_CASA",
+          "MINI_OMNI",
+          "MINI_CARD",
+          "MINI_SAVINGS"
+        ]
+      },
+      "window": "monthly",
+      "eligiblePackages": [
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_MEDAL_10",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": {
+        "op": "all_verified_same_period",
+        "package": "PLUS",
+        "badgeIds": [
+          "MINI_CASA",
+          "MINI_OMNI",
+          "MINI_CARD",
+          "MINI_SAVINGS"
+        ]
+      },
+      "window": "monthly",
+      "eligiblePackages": [
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_MEDAL_11",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": {
+        "op": "all_verified_same_period",
+        "package": "PLUS",
+        "badgeIds": [
+          "MINI_CASA",
+          "MINI_OMNI",
+          "MINI_CARD",
+          "MINI_SAVINGS"
+        ]
+      },
+      "window": "monthly",
+      "eligiblePackages": [
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_MEDAL_12",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": {
+        "op": "all_verified_same_period",
+        "package": "PLUS",
+        "badgeIds": [
+          "MINI_CASA",
+          "MINI_OMNI",
+          "MINI_CARD",
+          "MINI_SAVINGS"
+        ]
+      },
+      "window": "monthly",
+      "eligiblePackages": [
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Chỉ dành cho PLUS: đủ 4/4 Mini Badge được đối soát trong cùng tháng. Năm triển khai và chủ đề huy chương chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_01",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Tài khoản thanh toán: duy trì số dư. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_02",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Tài khoản thanh toán: số dư tích cực. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_03",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Tài khoản thanh toán: gia tăng dòng tiền. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_04",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Tài khoản thanh toán: tài khoản gắn kết. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_05",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Tài khoản thanh toán: tài khoản ổn định. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_06",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách OMNI: chuyển khoản đều đặn. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_07",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách OMNI: thanh toán hóa đơn. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_08",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách OMNI: nạp tiền chủ động. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_09",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách OMNI: khám phá tiện ích omni. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_10",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách OMNI: kết nối mọi người. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_11",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Thẻ Debit: chuyên gia không chạm. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_12",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Thẻ Debit: nội trợ thông thái. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_13",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Thẻ Debit: tín đồ ẩm thực. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_14",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Thẻ Debit: mua sắm trực tuyến. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_15",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Thẻ Debit: chi tiêu đều đặn. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_16",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Thẻ Credit: chủ động với thẻ tín dụng. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_17",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Thẻ Credit: mua sắm bằng thẻ tín dụng. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_18",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Thẻ Credit: ẩm thực cùng ocb. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_19",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Thẻ Credit: trải nghiệm đa ngành hàng. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_20",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Thẻ Credit: thanh toán dư nợ đúng hạn. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_21",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Tiền gửi tiết kiệm: tích tiểu thành đại. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_22",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Tiền gửi tiết kiệm: nâng mức tích lũy. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_23",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Tiền gửi tiết kiệm: duy trì tiền gửi. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_24",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Tiền gửi tiết kiệm: gửi tiết kiệm đều đặn. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    },
+    {
+      "ruleId": "RULE_CH_25",
+      "version": 1,
+      "approvalStatus": "pending_approval",
+      "activeExpression": null,
+      "proposedExpression": null,
+      "window": "configured",
+      "eligiblePackages": [
+        "START",
+        "PLUS"
+      ],
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "sourceSystem": null,
+      "tierThresholds": null,
+      "diamondEligible": false,
+      "description": "Thử thách Tiền gửi tiết kiệm: tiết kiệm bền vững. Ngưỡng, kỳ đánh giá, giao dịch hợp lệ và cấp độ chờ phê duyệt."
+    }
+  ]
+}

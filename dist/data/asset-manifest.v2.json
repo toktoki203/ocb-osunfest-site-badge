@@ -1,0 +1,342 @@
+{
+  "version": 2,
+  "boardsAreReferenceOnly": true,
+  "assets": [
+    {
+      "badgeId": "PIECE_CASA",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/A.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "PIECE_OMNI",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/A.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "PIECE_DEBIT",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/A.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "PIECE_CREDIT",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/A.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "PIECE_SAVINGS",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/A.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "BUNDLE_START",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/B.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "BUNDLE_PLUS",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/B.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MINI_CASA",
+      "artworkUrl": "assets/PLUS_CASA_100K.webp",
+      "status": "existing_illustration",
+      "referenceBoard": "assets/boards/C.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MINI_OMNI",
+      "artworkUrl": "assets/PLUS_OMNI_TX.webp",
+      "status": "existing_illustration",
+      "referenceBoard": "assets/boards/C.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MINI_CARD",
+      "artworkUrl": "assets/PLUS_CARD_TX.webp",
+      "status": "existing_illustration",
+      "referenceBoard": "assets/boards/C.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MINI_SAVINGS",
+      "artworkUrl": "assets/PLUS_SAVE_1M.webp",
+      "status": "existing_illustration",
+      "referenceBoard": "assets/boards/C.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_01",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_02",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_03",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_04",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_05",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_06",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_07",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_08",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_09",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_10",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_11",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "MEDAL_12",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/D.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_01",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_02",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_03",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_04",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_05",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_06",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_07",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_08",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_09",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_10",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_11",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_12",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_13",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_14",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_15",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_16",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_17",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_18",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_19",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_20",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_21",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_22",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_23",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_24",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    },
+    {
+      "badgeId": "CH_25",
+      "artworkUrl": null,
+      "status": "awaiting_individual_artwork",
+      "referenceBoard": "assets/boards/E.png",
+      "requiredDelivery": "Transparent PNG >=512px or approved SVG; no board crops"
+    }
+  ]
+}

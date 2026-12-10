@@ -1,0 +1,395 @@
+{
+  "base_url": "https://ocb-osunfest-achievements.nguoidungthongminh25.chatgpt.site/assets/",
+  "files": [
+    {
+      "path": "M11_BEE.webp",
+      "size": 201064,
+      "sha256": "42617c3d8f738ed60360a561f8dbcc539b5894fe6b7c09b639c608d786cad068"
+    },
+    {
+      "path": "M11_MASTER.webp",
+      "size": 210352,
+      "sha256": "2fc39bf59b2565ed365a4af7a88968ab3c53b5bcecdfe6010c3d52c0199d3a25"
+    },
+    {
+      "path": "M11_SPEND.webp",
+      "size": 223648,
+      "sha256": "1aca021adf3143cb99df6126d1793a028d43dc602df42bff791c2b47e0442454"
+    },
+    {
+      "path": "PLUS_CARD_TX.webp",
+      "size": 208836,
+      "sha256": "7a3d54f1a2bcdb31762a6295f86c12430991b5770b43cd94e9826cb266bb8203"
+    },
+    {
+      "path": "PLUS_CASA_100K.webp",
+      "size": 201766,
+      "sha256": "4d71feec1ce15a4ea89604013e689ff36a41eb9fd5c7ae2151d0c01b7c27284c"
+    },
+    {
+      "path": "PLUS_OMNI_TX.webp",
+      "size": 196518,
+      "sha256": "4751b1e054258b606652211f2bc3dfba3f82e993fb661233001f89dbe962770c"
+    },
+    {
+      "path": "PLUS_SAVE_1M.webp",
+      "size": 212090,
+      "sha256": "3fc9056c84cf0517a0d2c1b78f513a157e9d8398f867a2624d245bfef328bc8f"
+    },
+    {
+      "path": "boards/A.png",
+      "size": 2942204,
+      "sha256": "8d8b598aaec83dd65e7da2ab826f6ee856e1d30b85c11060f5a551c5b78b6030"
+    },
+    {
+      "path": "boards/B.png",
+      "size": 2817224,
+      "sha256": "9492db968c7cf57e649f87bb7eeda1315ad3af2f485e5cc5f143b8fa0f83bac8"
+    },
+    {
+      "path": "boards/C.png",
+      "size": 2800219,
+      "sha256": "64c15673a1d4a53c2d7a313026c4e07ac783e854e3836e875b4525f7330e0fde"
+    },
+    {
+      "path": "boards/D.png",
+      "size": 3059877,
+      "sha256": "41897a9a8362e7dd02b6fca867882b7250c84c7aab2e5698d16a651c73705221"
+    },
+    {
+      "path": "boards/E.png",
+      "size": 3076540,
+      "sha256": "fb3fcb66f80de5d4b54e7919b1d26b0835e40ace5a9f6a61b6b8e8dffeabcdb5"
+    },
+    {
+      "path": "boards/E2.png",
+      "size": 2862897,
+      "sha256": "d0ba4ba6a50c968cf7e3af100902ed81cabfb4a01ce121399f9d35dbbbbcd461"
+    },
+    {
+      "path": "hero-desktop.jpg",
+      "size": 371719,
+      "sha256": "162ade40885cccb5d84ccc238efcd06d5f495a049e38e7145ffdc3366f5102ec"
+    },
+    {
+      "path": "hero-mobile.jpg",
+      "size": 397236,
+      "sha256": "7d9d4085f828d3827bddb10d1b495e0ebe681d0b40735616de53a869b16c313b"
+    },
+    {
+      "path": "product-v3/BUNDLE_PLUS.png",
+      "size": 348357,
+      "sha256": "3a1806f9250b143b2b635014793e85d1bef9a15501b6b1a350392d43154ee0cd"
+    },
+    {
+      "path": "product-v3/BUNDLE_START.png",
+      "size": 309300,
+      "sha256": "d8fba89b73f93decfb5d1e6259de2761128f484acfe6c53c88da750e708f8763"
+    },
+    {
+      "path": "product-v3/CHALLENGE_01.png",
+      "size": 281722,
+      "sha256": "f51b0b2f96e702fdef06b8d669f94c1c7f595888d7389b48337463e0f8214d93"
+    },
+    {
+      "path": "product-v3/CHALLENGE_02.png",
+      "size": 280525,
+      "sha256": "683424ea5ddd544c573d3237655e870091ba860060215e4b0d7b2f9018d5ef88"
+    },
+    {
+      "path": "product-v3/CHALLENGE_03.png",
+      "size": 284319,
+      "sha256": "dc10659eceb1df0a6bfc6ed989484983538702244a85f1a4166f13d65a0db495"
+    },
+    {
+      "path": "product-v3/CHALLENGE_04.png",
+      "size": 285948,
+      "sha256": "aeeb07245b3f1e1855f038744337e15ff26761b036779e22492dfa32573456d6"
+    },
+    {
+      "path": "product-v3/CHALLENGE_05.png",
+      "size": 262814,
+      "sha256": "e1cec72bcffb6ec62b4ac76b09aaba3e4508b4a27b0b24fe6d3aa5bf3c9c00cb"
+    },
+    {
+      "path": "product-v3/CHALLENGE_06.png",
+      "size": 269390,
+      "sha256": "ff71f93a3939840a7dd40ed5723600653ac90c1d86e7bb0fd438c956b019c395"
+    },
+    {
+      "path": "product-v3/CHALLENGE_07.png",
+      "size": 280621,
+      "sha256": "f8586ce385a12d36d7b0c95d04498870b49404fd514506a97e812e7cf3bcae75"
+    },
+    {
+      "path": "product-v3/CHALLENGE_08.png",
+      "size": 281860,
+      "sha256": "53395301c655309f1734fd17d3cbf753995883dcb765778991b7c8d5d39e36a5"
+    },
+    {
+      "path": "product-v3/CHALLENGE_09.png",
+      "size": 282189,
+      "sha256": "86fad7b2a11f2f82aae3cc6862d1dc289d3cd8e30fe0335a0eebe0d2bb459abe"
+    },
+    {
+      "path": "product-v3/CHALLENGE_10.png",
+      "size": 250942,
+      "sha256": "41363a9cf5d0a71569632eeac74eca7309752df2a548d07017a8b38af577e9fa"
+    },
+    {
+      "path": "product-v3/CHALLENGE_11.png",
+      "size": 311607,
+      "sha256": "66a436ef5f6f8504497a3f0546e45b14fa5d6f1d0ac3ab2048d5988c0c06c117"
+    },
+    {
+      "path": "product-v3/CHALLENGE_12.png",
+      "size": 300261,
+      "sha256": "44ed51042a5a73cb2aa01397395ced299174abfef84a9ea7ce4d1782b1903094"
+    },
+    {
+      "path": "product-v3/CHALLENGE_13.png",
+      "size": 271340,
+      "sha256": "85de8309431a0e13092d534e6de92cde5eea3d68e299c1d8cbede46f4c89f61b"
+    },
+    {
+      "path": "product-v3/CHALLENGE_14.png",
+      "size": 279978,
+      "sha256": "7c8bf4545ec6aba61cf70754d28e6da802a434673c39529660809b2113d4053c"
+    },
+    {
+      "path": "product-v3/CHALLENGE_15.png",
+      "size": 259316,
+      "sha256": "82025d23fa1ace71482b8c3041e78a42fbd68c5afbcb5ab0b1dd8a874fac7498"
+    },
+    {
+      "path": "product-v3/CHALLENGE_16.png",
+      "size": 296188,
+      "sha256": "487a7499a980f815493fde988dc43040624b16f9d16ad2536b11203748b2e594"
+    },
+    {
+      "path": "product-v3/CHALLENGE_17.png",
+      "size": 293099,
+      "sha256": "5c6f199dfb230d2d896435b27a02a5f2e14544118cecdfe9b74629979faf6da0"
+    },
+    {
+      "path": "product-v3/CHALLENGE_18.png",
+      "size": 295905,
+      "sha256": "b1992a1aa6fbda47fbaeac9bd9218d8adc7a3d51710502cc7114676def7880d7"
+    },
+    {
+      "path": "product-v3/CHALLENGE_19.png",
+      "size": 286676,
+      "sha256": "c9fc7768a4cfb5834432d1214d8859c1bb623348973615366a968c7fd8d7afd4"
+    },
+    {
+      "path": "product-v3/CHALLENGE_20.png",
+      "size": 259876,
+      "sha256": "de42de56ed342950492146580cad10777df98cb35ad7a6e48aff59c265638e91"
+    },
+    {
+      "path": "product-v3/CHALLENGE_21.png",
+      "size": 273566,
+      "sha256": "4cebfebdacede4344869d9ce3eeba00a8239bf2a3cee17ec2c1607a1d8cd0aea"
+    },
+    {
+      "path": "product-v3/CHALLENGE_22.png",
+      "size": 276805,
+      "sha256": "db2fa492f4a764c8a4938cbf186d71fe7a3a1d7071bdbbad287c10949645f6ac"
+    },
+    {
+      "path": "product-v3/CHALLENGE_23.png",
+      "size": 271635,
+      "sha256": "11ccf52e4f10bd9518c5b1d35bdc27710250e4a4284fdde236af518987621b76"
+    },
+    {
+      "path": "product-v3/CHALLENGE_24.png",
+      "size": 278605,
+      "sha256": "1faf08235b5511d12d0a7a8431ab818ba3ea14a40f0d49b44b7bea6dffe6bb69"
+    },
+    {
+      "path": "product-v3/CHALLENGE_25.png",
+      "size": 260101,
+      "sha256": "12b426f85964444b6fc8899fc98786d9589e24aa3ddaa86f6494f84bacf9e433"
+    },
+    {
+      "path": "product-v3/FRAME_BRONZE.png",
+      "size": 193164,
+      "sha256": "dc937b9c02dd82079f2777810a25279291af9b8f296174cbbf4303c8789feea4"
+    },
+    {
+      "path": "product-v3/FRAME_DIAMOND.png",
+      "size": 176562,
+      "sha256": "7ed0d1f6a9c3b05365ac4ad352c4356da339434339278ee7412707916e801852"
+    },
+    {
+      "path": "product-v3/FRAME_GOLD.png",
+      "size": 175354,
+      "sha256": "bd9f8638031ac3850cd300ad4ecb78c04151de2f4d04c40b3cc8d93f3f0309be"
+    },
+    {
+      "path": "product-v3/FRAME_SILVER.png",
+      "size": 56779,
+      "sha256": "88ba00f28fa0db3b239c4ddc1d118a736ea9951a9c8a864f71e283a6bb3aa6f7"
+    },
+    {
+      "path": "product-v3/M11_BEE_HIRES.png",
+      "size": 2246663,
+      "sha256": "f69db643c76c68a0507bd8a53dd57a30b7f09cf6d23620539f558377cb28ba77"
+    },
+    {
+      "path": "product-v3/MEDAL_MONTH_01.png",
+      "size": 298840,
+      "sha256": "62a033cdd3c77b31e1d14ab82687c4062abcd7a45b742b3dbb9745ff9bddf37f"
+    },
+    {
+      "path": "product-v3/MEDAL_MONTH_02.png",
+      "size": 288895,
+      "sha256": "752d358876255cd81326ee74e14a47c5492565088a6d4f41901f4074beb4e451"
+    },
+    {
+      "path": "product-v3/MEDAL_MONTH_03.png",
+      "size": 292536,
+      "sha256": "b494866b6bd82f1309d1b710753d52930fd8f4de74654b8ef8731507792eef2e"
+    },
+    {
+      "path": "product-v3/MEDAL_MONTH_04.png",
+      "size": 286982,
+      "sha256": "3e5236f68c1c62d94690f6b207227c4ea8b65e834f8a0601674a8a4f8f4f5e83"
+    },
+    {
+      "path": "product-v3/MEDAL_MONTH_05.png",
+      "size": 294477,
+      "sha256": "d9c65458408ad813991bb3ab0913e903be81cb06b9c181612b25b4abb225edab"
+    },
+    {
+      "path": "product-v3/MEDAL_MONTH_06.png",
+      "size": 291322,
+      "sha256": "4aa9fcb8bb2e48a01394e7217577184ee658ec700cf0cb8625c60d68d91abf07"
+    },
+    {
+      "path": "product-v3/MEDAL_MONTH_07.png",
+      "size": 290815,
+      "sha256": "3edeca7dd5f736911473cc00dec430a13e4672cd4d739ab4a6f7b776e9f882ff"
+    },
+    {
+      "path": "product-v3/MEDAL_MONTH_08.png",
+      "size": 289533,
+      "sha256": "20b5d65a5be68438cdc67bf5db598af1acfc4c2515a596b8b923c92cb4d0b351"
+    },
+    {
+      "path": "product-v3/MEDAL_MONTH_09.png",
+      "size": 275540,
+      "sha256": "e52fd764c95d20f8a4cfb89b938f70dbe6ba2b7aae51139a328af965fdf0bc0a"
+    },
+    {
+      "path": "product-v3/MEDAL_MONTH_10.png",
+      "size": 275332,
+      "sha256": "95096120c3371beca548b6137c799940ae86ea286520eac3e56d52d082bd20f7"
+    },
+    {
+      "path": "product-v3/MEDAL_MONTH_11.png",
+      "size": 270166,
+      "sha256": "32e0118226ec12c93d5c45a7ac06ee2fbe1e73d266ead1986fbd3d534229fd46"
+    },
+    {
+      "path": "product-v3/MEDAL_MONTH_12.png",
+      "size": 277761,
+      "sha256": "ba0a799084eb8a1e0efec25a2c8a6b022835d8603e06b2ae209b24c22229adf5"
+    },
+    {
+      "path": "product-v3/MINI_CARD.png",
+      "size": 313613,
+      "sha256": "61b9d38dd9801a0079052a944c766c96d28148d288c94f11e021118e79aca103"
+    },
+    {
+      "path": "product-v3/MINI_CARD_HIRES.png",
+      "size": 2237669,
+      "sha256": "15aa7d92081d667bb6356d53973f65b2a5b6856c28aabce0727c68ac870291bb"
+    },
+    {
+      "path": "product-v3/MINI_CASA.png",
+      "size": 309060,
+      "sha256": "69b7e4708658e3cb5aff57fda5cc180e5a28fa7ed2c50f4ca754e969d0176341"
+    },
+    {
+      "path": "product-v3/MINI_CASA_HIRES.png",
+      "size": 2180321,
+      "sha256": "867bb3b4c6680c4f34fc76a3e32afcfc231408c7e258a94f097c0dc5b72ecc9b"
+    },
+    {
+      "path": "product-v3/MINI_OMNI.png",
+      "size": 328683,
+      "sha256": "8318cab889f2ca28cd4c02866d35cb1e0c03c614b5bf38442b2968287b265a26"
+    },
+    {
+      "path": "product-v3/MINI_OMNI_HIRES.png",
+      "size": 2159402,
+      "sha256": "681d5e2303b8c9322c850e9c7884b5841233cb0173e30bbbf3f5d3aee6336196"
+    },
+    {
+      "path": "product-v3/MINI_SAVINGS.png",
+      "size": 331158,
+      "sha256": "7fd72664f0c50196b4334d3d9951fa96f79ab3020598f8ef32678702ae5fe371"
+    },
+    {
+      "path": "product-v3/MINI_SAVINGS_HIRES.png",
+      "size": 2209848,
+      "sha256": "8cd76a6ed097b60f227ffd8ee5890297cd56d2e21cf38cbd17be3be272f5ca38"
+    },
+    {
+      "path": "product-v3/MONTH_FINANCE_HIRES.png",
+      "size": 2150808,
+      "sha256": "437aa24f7b0f5a21f21d69d2dbace3a1072dac0d61ea2a024792a8389084457a"
+    },
+    {
+      "path": "product-v3/MONTH_SPENDING_HIRES.png",
+      "size": 2297306,
+      "sha256": "c70587db7cb2d5af37b67062e830d0156d6ac57e896d36416255bf4c5c83285c"
+    },
+    {
+      "path": "product-v3/OCB_PLUS_11.png",
+      "size": 2412035,
+      "sha256": "a9112c027711550569076c62f831d65c9f5689432b6ec9fb9083c15e99ee17bc"
+    },
+    {
+      "path": "product-v3/PROD_CASA.png",
+      "size": 256765,
+      "sha256": "488e6a7bf06dce268ecf49bf2a70612c06422630af5d9b3bdc17c489ed331d19"
+    },
+    {
+      "path": "product-v3/PROD_CREDIT.png",
+      "size": 243966,
+      "sha256": "62a32c81336676bc84070fb8ffec7bb0027828b358bb55fb8f70e11fbe6deeef"
+    },
+    {
+      "path": "product-v3/PROD_DEBIT.png",
+      "size": 241597,
+      "sha256": "cdd0134d7ab46bd0e81331fd03ac5e11ca1735f9a95058794a453f62dc8d5a72"
+    },
+    {
+      "path": "product-v3/PROD_OMNI.png",
+      "size": 246384,
+      "sha256": "3c7f5a47ad91ac82bce5f33bc37cf0df5a246c6c4fc75390953f9fcd31bc100d"
+    },
+    {
+      "path": "product-v3/PROD_SAVINGS.png",
+      "size": 255257,
+      "sha256": "7b1513a75bf2e0d2b429aaa74bb4e6c960f09cb46c9324a5a68a380e5e3e446b"
+    },
+    {
+      "path": "ring-diamond.png",
+      "size": 1135465,
+      "sha256": "c6bbd6194dbaa2a1fc459538d3b900dea0286209ed43ac152c93bacced6c605c"
+    },
+    {
+      "path": "ring-gold.png",
+      "size": 889539,
+      "sha256": "48611ab5eb3f729f594d75284ed24493c8fb8de0199da12dcf0dfadf5476cc64"
+    },
+    {
+      "path": "ring-silver.png",
+      "size": 948358,
+      "sha256": "1bb84e1cc0750704f4ed3272ac784e8f6142f5110753baba601494e7d8e1e6fd"
+    }
+  ]
+}

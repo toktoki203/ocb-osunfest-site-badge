@@ -1,10 +1,7 @@
-node_modules
-dist
+__pycache__/
+*.pyc
 .env
 .env.*
-!.env.example
-.DS_Store
-*.log
-coverage
-.vscode
-.idea
+/dist/assets/**/*.png
+/dist/assets/**/*.jpg
+/dist/assets/**/*.webp

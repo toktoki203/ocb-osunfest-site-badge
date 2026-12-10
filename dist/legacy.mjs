@@ -1,0 +1,45 @@
+const pending = 'Chờ phê duyệt quy tắc.';
+export const legacyCatalog = Object.fromEntries([
+  ['M11_BEE','Con Ong Chăm Chỉ','month','Xác minh đủ bốn tiêu chí Mini Badge OCB PLUS trong kỳ.'],
+  ['M11_SPEND','Cao Thủ Chi Tiêu','month',pending],
+  ['M11_MASTER','Bậc Thầy Tài Chính','month',pending],
+  ['PLUS_CASA_100K','Tài Khoản Thanh Toán','mini','Duy trì số dư từ 100.000 đồng. Thời gian và cách xác định số dư đang chờ phê duyệt.'],
+  ['PLUS_OMNI_TX','OMNI 1 Giao Dịch','mini','Có ít nhất một giao dịch chuyển tiền hợp lệ trong tháng.'],
+  ['PLUS_CARD_TX','Debit & Credit','mini','Có ít nhất một giao dịch. Cách tính theo loại thẻ đang chờ phê duyệt.'],
+  ['PLUS_SAVE_1M','E-Savings / Flexi Savings','mini','Gửi mới hợp lệ từ 1.000.000 đồng theo quy tắc giao dịch được phê duyệt.'],
+  ['STAR_CASA','Số dư 100K','star','Duy trì số dư tối thiểu 100.000 đồng.','PLUS_CASA_100K.webp'],
+  ['STAR_OMNI','Chuyển tiền OMNI','star','Có ít nhất 1 giao dịch chuyển tiền qua OMNI.','star-omni.svg'],
+  ['STAR_DEBIT','Giao dịch Debit','star','Có ít nhất 1 giao dịch bằng thẻ Debit mỗi tháng.','star-debit.svg']
+,
+  ['BANK_OMNI', 'Khởi động OMNI', 'bank', 'Hoàn thành hướng dẫn làm quen với ứng dụng OMNI.', 'lock.svg'],
+  ['BANK_TRANSFER', 'Chuyển tiền đầu tiên', 'bank', 'Thực hiện 1 lượt chuyển tiền thành công trên OMNI mô phỏng.', 'lock.svg'],
+  ['BANK_QR', 'Quét QR thành thạo', 'bank', 'Hoàn thành 2 bài thanh toán QR trong môi trường mô phỏng.', 'lock.svg'],
+  ['BANK_BILLS', 'Thanh toán đúng hẹn', 'bank', 'Hoàn thành bài thực hành thanh toán hóa đơn trên OMNI.', 'lock.svg'],
+  ['BANK_DEBIT', 'Làm quen thẻ Debit', 'bank', 'Hoàn thành bài thực hành thanh toán bằng thẻ Debit mô phỏng.', 'lock.svg'],
+  ['BANK_CONTACTLESS', 'Chạm để thanh toán', 'bank', 'Hoàn thành 1 kịch bản thanh toán không tiếp xúc.', 'lock.svg'],
+  ['BANK_CARD_LOCK', 'Chủ động bảo vệ thẻ', 'bank', 'Thực hành khóa và mở khóa thẻ trong bài mô phỏng.', 'lock.svg'],
+  ['BANK_STATEMENT', 'Đọc hiểu sao kê', 'bank', 'Trả lời đúng 4/5 câu hỏi về các mục trên sao kê mẫu.', 'lock.svg'],
+  ['BANK_SAVINGS', 'Bước đầu tích lũy', 'bank', 'Lập 1 mục tiêu tiết kiệm trong bài thực hành.', 'lock.svg'],
+  ['BANK_TERM', 'Hiểu kỳ hạn', 'bank', 'Hoàn thành bài kiểm tra phân biệt 3 kỳ hạn tiết kiệm.', 'lock.svg'],
+  ['BANK_BUDGET', 'Quản lý chi tiêu', 'bank', 'Lập ngân sách cho 1 tình huống khách hàng giả định.', 'lock.svg'],
+  ['BANK_ALERT', 'Thông báo chủ động', 'bank', 'Hoàn thành bài thực hành thiết lập thông báo giao dịch.', 'lock.svg'],
+  ['BANK_PASSWORD', 'Mật khẩu vững vàng', 'bank', 'Hoàn thành bài học về bảo mật mật khẩu.', 'lock.svg'],
+  ['BANK_OTP', 'Bảo vệ mã OTP', 'bank', 'Trả lời đúng toàn bộ câu hỏi trong bài học về OTP.', 'lock.svg'],
+  ['BANK_PHISHING', 'Nhận diện giả mạo', 'bank', 'Nhận diện đúng 3 tình huống lừa đảo mô phỏng.', 'lock.svg'],
+  ['BANK_DATA', 'Bảo vệ dữ liệu', 'bank', 'Hoàn thành bài học về bảo mật dữ liệu khách hàng.', 'lock.svg'],
+  ['BANK_KYC', 'Hiểu định danh', 'bank', 'Hoàn thành 1 tình huống định danh khách hàng giả định.', 'lock.svg'],
+  ['BANK_PRODUCT', 'Khám phá sản phẩm', 'bank', 'Hoàn thành 3 bài giới thiệu sản phẩm ngân hàng.', 'lock.svg'],
+  ['BANK_FEES', 'Hiểu biểu phí', 'bank', 'Tra cứu đúng thông tin trong 2 tình huống dùng biểu phí mẫu.', 'lock.svg'],
+  ['BANK_LISTEN', 'Lắng nghe khách hàng', 'bank', 'Hoàn thành 1 bài thực hành xác định nhu cầu khách hàng.', 'lock.svg'],
+  ['BANK_SUPPORT', 'Hỗ trợ tận tâm', 'bank', 'Hoàn thành 2 tình huống hỗ trợ khách hàng mô phỏng.', 'lock.svg'],
+  ['BANK_COMPLAINT', 'Tiếp nhận phản hồi', 'bank', 'Hoàn thành bài thực hành ghi nhận và chuyển tiếp phản hồi.', 'lock.svg'],
+  ['BANK_BRANCH', 'Hiểu quy trình quầy', 'bank', 'Hoàn thành bài kiểm tra về quy trình giao dịch tại quầy.', 'lock.svg'],
+  ['BANK_ACCESS', 'Hỗ trợ tiếp cận', 'bank', 'Hoàn thành 1 tình huống hỗ trợ khách hàng gặp khó khăn khi dùng ứng dụng.', 'lock.svg'],
+  ['BANK_MENTOR', 'Đồng hành cùng đồng đội', 'bank', 'Hoàn thành 1 buổi hướng dẫn nội bộ theo kịch bản mẫu.', 'lock.svg']
+].map(([id,title,group,rule,file = id+'.webp']) => [id,{id,title,group,rule,art:'assets/'+file}]));
+export const legacyDemo = new Map([
+  ['OCB001',{name:'Minh Anh',unit:'Đội mẫu A',review:{M11_SPEND:'pending'},earned:['M11_BEE','PLUS_CASA_100K','PLUS_OMNI_TX','PLUS_CARD_TX','PLUS_SAVE_1M']}],
+  ['OCB002',{name:'Hoàng Nam',unit:'Đội mẫu B',review:{M11_BEE:'locked',PLUS_SAVE_1M:'pending'},earned:['M11_SPEND','PLUS_OMNI_TX','PLUS_CARD_TX']}],
+  ['OCB003',{name:'Thanh Vy',unit:'Đội mẫu C',review:{M11_BEE:'locked',PLUS_OMNI_TX:'locked'},earned:['M11_MASTER','PLUS_CASA_100K','PLUS_SAVE_1M']}],
+  ['OCBSTAR',{name:'OCB Star',unit:'CBNV Onboarding',onboarding:true,earned:['STAR_CASA','STAR_OMNI','STAR_DEBIT']}]
+]);

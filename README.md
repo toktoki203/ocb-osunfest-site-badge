@@ -1,119 +1,40 @@
-# OCB OSUNFEST — Product Holding Achievement Hub
+# OCB OSUNFEST · Bản demo huy hiệu
 
-> **Trạng thái:** Reconstructed demo implementation  
-> **Phạm vi:** Bản dựng giao diện React + TypeScript + Vite từ đặc tả dự án; không phải source code gốc của OCB và chưa kết nối hệ thống nội bộ.
+**Bàn giao coding agent: mã nguồn gốc của Site tĩnh v23** (commit nguồn `901049edc9de8d380791f7222ad01a22a6b3ce57`). Nhánh này độc lập với bản React demo trên `main`. Trên nhánh này, `dist/` chính là mã frontend chỉnh trực tiếp, không phải thư mục build có thể xóa. Không cần `npm install`.
 
-## Tổng quan
+```sh
+python3 scripts/fetch-assets.py
+node --test tests/*.test.mjs visual-demo.test.mjs
+node --check dist/app.js
+python3 -m http.server 8000 --directory dist
+```
 
-OCB OSUNFEST Achievement Hub mô phỏng trải nghiệm “Mảnh ghép OCB” cho hành trình Product Holding: tra cứu Sale Code, theo dõi mini badge, mảnh ghép, huy hiệu tháng, huy hiệu thử thách và các khung Silver / Gold / Diamond.
+Mở http://localhost:8000 và dùng `OCB001`. Script tải đúng 78 ảnh raster từ Site công khai và đối chiếu SHA-256. Sáu SVG nằm sẵn trong Git. Nếu ảnh trên Site đã đổi, dùng ZIP offline v23 do chủ dự án cung cấp; ZIP chứa toàn bộ ảnh nên không cần tải lại. Không cần thông tin đăng nhập để chạy local. Định danh triển khai của ChatGPT Sites và tài liệu nội bộ không nằm trong nhánh public.
+Triển khai tĩnh từ `dist`. Ba mã thử là OCB001, OCB002, OCB003.
+Ảnh WebP được chuyển từ bảy JPEG đã cung cấp, với phần nền trắng ngoài viền được tách. Biểu tượng khóa chung là SVG. Chưa có file mascot độc lập, logo rời hoặc phim intro.
+Bản demo chứa duy nhất dữ liệu giả và ảnh demo. Không đưa dữ liệu nhân viên vào mã nguồn. Khi chuyển production, triển khai OCB SSO, kiểm tra quyền từng yêu cầu ở máy chủ, cấp URL riêng tư cho artwork, bổ sung nhập liệu có kiểm duyệt và dịch vụ kết xuất H.264.
+PNG xuất từ cùng canvas dùng cho bản xem trước. Ba tỷ lệ: 1920×1080, 1080×1080, 1080×1920.
 
-Bản demo hiện chạy bằng dữ liệu mẫu ở frontend. Không nhập dữ liệu CBNV thật hoặc thông tin tài khoản/thẻ thật vào repository public này.
+## Badge system v2 (A–E) — 2026-11-03
 
-## Chạy dự án
+This release is a PUBLIC DEMO. No employee registry, SSO, production rule engine, admin imports, database or real financial eligibility calculation is included. SaleCodes select fictitious browser-side fixtures only. Never add real employee/financial data to these files.
 
-Yêu cầu: Node.js 18+ và npm.
+- `dist/catalog.mjs`: 48 draft core entries (A 5, B 2, C 4, D 12, E 25), stable IDs and separate rule/art fields.
+- `dist/model.mjs`: display selectors and defensive award checks; not a production evaluator. Missing records are `not_evaluated`; no badge is granted by clicking, changing filters, changing months or completing a local counter.
+- `dist/data/badge-catalog.v2.json`, `rules.draft.v1.json`, `asset-manifest.v2.json`: integration exports; regenerate using `node scripts-export.mjs`. All active expressions remain null. Proposal values are unapproved and not executable award rules. Programme year is null; 2026-11 is explicitly demo-only.
+- `dist/legacy.mjs`: original artwork mappings and prior sample collections. Original image files unchanged.
+- `dist/assets/boards/`: six supplied boards retained whole for the reference viewer, not cropped into production art. Individual A/B/D/E art is still missing. C temporarily reuses the existing matching product illustrations and labels this in UI.
+- Default five columns; ten cards fit within the vertical scroll viewport. Narrow screens scroll horizontally inside that viewport to keep five readable columns; page itself does not overflow.
+- All seven specified statuses supported, plus `not_evaluated`. Not applicable entries excluded from personal counts. Progress and tiers require explicit approved/verified flags. Diamond additionally requires catalog eligibility.
+- START is the package name in the handoff; the prior OCB Star onboarding demo maps to START. START has three monthly minis and no D medals. No points are awarded. PLUS has four minis; D additionally requires a verified award record and all four matching-period mini records.
+- A/B records use badge ID once; C/D include month in their key. E has no invented thresholds.
 
-~~~bash
-npm install
-npm run dev
-~~~
+### Demo/QA cases
+`OCB001` PLUS 4/4; `OCB002` partial + pending; `OCB003` partial + in progress; `OCBSTAR` START 3/3. Additional codes `START0`, `START3`, `PLUS0`, `PLUS4` cover zero/full cases. Month switching shows unknown records rather than carrying awards forward. Past medal failures are explicitly seeded demo records, not inferred from missing data.
 
-Mở URL local được Vite hiển thị (mặc định http://localhost:5173).
+Run `node --test tests/catalog.test.mjs` and `node --check dist/app.js`. Chrome preview verified lookup, five-column/two-row viewport, detail state, share preview, filter and reference board interactions. Other browsers require device QA.
 
-Kiểm tra TypeScript và build production:
+### Production integration boundary
+Replace demo fixtures with an authenticated, server-authorized minimal badge registry response. Key records by employeeId/badgeId/period/tier; maintain verificationStatus, verifiedAt, source, ruleVersion and audit history. Server issuance must be idempotent. Only approved rule versions may evaluate upstream transactions; do not return balances, account numbers or transactions to this UI. Keep draft expressions disabled. Confirm PLUS, points, programme year and tier rules with Product before enabling them. Supply approved separate badge art via the manifest; never substitute a board crop.
 
-~~~bash
-npm run typecheck
-npm run build
-npm run preview
-~~~
-
-## Sale Code demo
-
-~~~text
-OSF-PLUS-FULL-1111
-~~~
-
-Mã này là fixture giả lập để xem giao diện. Các trạng thái mini badge, mảnh ghép, tháng 11 và thử thách không phản ánh quyền lợi của nhân viên thực tế.
-
-## Tính năng đang có
-
-- Responsive UI desktop/mobile theo hướng OCB OSUNFEST.
-- Tra cứu Sale Code demo; mã không hợp lệ hiển thị trạng thái không tìm thấy.
-- 4 mini badge: CASA, OMNI, Card, Savings.
-- Mảnh ghép hiển thị màu khi mở và grayscale khi khóa, có floating motion nhẹ.
-- Khung Silver / Gold / Diamond luôn hiển thị, trạng thái khóa trong demo.
-- Bộ sưu tập huy hiệu tháng gồm đủ 12 tháng; tháng 11 mở trong fixture demo.
-- Bộ sưu tập 25 huy hiệu thử thách thuộc 5 nhóm: Tài khoản, OMNI, Debit, Credit, Savings.
-- Hiển thị trạng thái ACHIEVED, LOCKED, IN_PROGRESS, PENDING, UPGRADED, EXPIRED, NOT_APPLICABLE và PERIOD_CLOSED.
-
-## Cấu trúc source
-
-~~~text
-.
-├── docs/
-│   ├── ASSET_IMPORT_GUIDE.md
-│   └── BUSINESS_RULES.md
-├── public/
-│   └── assets/
-│       └── README.md
-├── src/
-│   ├── data/
-│   │   └── catalog.ts
-│   ├── domain/
-│   │   └── status.ts
-│   ├── services/
-│   │   └── demoRepository.ts
-│   ├── App.tsx
-│   ├── main.tsx
-│   └── styles.css
-├── index.html
-├── package.json
-├── tsconfig.json
-└── vite.config.ts
-~~~
-
-## Rule nghiệp vụ
-
-Các rule đã ghi nhận được tổng hợp tại docs/BUSINESS_RULES.md. Một số điều kiện còn cần phê duyệt, bao gồm chi tiết cấp điểm, điều kiện đủ tháng, thử thách và mốc nâng hạng Silver / Gold / Diamond.
-
-Không coi fixture trong source là rule production. Trước khi kết nối dữ liệu thật cần có rule versioning, phê duyệt nghiệp vụ, kiểm soát thời điểm chốt dữ liệu, đối soát và audit trail.
-
-## Asset
-
-Hiện repository chưa chứa artwork gốc OSUNFEST. Giao diện đang dùng CSS, biểu tượng ký hiệu và placeholder để mô phỏng bố cục/trạng thái. Xem docs/ASSET_IMPORT_GUIDE.md trước khi thêm ảnh nền, mascot, puzzle, monthly badges, challenge badges hoặc tier frames chính thức.
-
-Không được gắn nhãn hình placeholder là artwork OCB chính thức.
-
-## Giới hạn bản demo
-
-Bản demo không:
-- Kết nối OCB SSO hoặc hệ thống nhân sự.
-- Truy vấn dữ liệu CASA, OMNI, thẻ hoặc tiền gửi thực tế.
-- Xác minh quyền lợi nhân viên từ hệ thống nguồn.
-- Phát hành điểm, badge hoặc quyền đổi quà thực.
-- Thay thế quy trình kiểm soát, đối soát và phê duyệt nghiệp vụ.
-
-## Trước khi production
-
-1. Phê duyệt đầy đủ Business Rules và versioning.
-2. Tích hợp SSO, backend và API được ủy quyền.
-3. Định nghĩa nguồn dữ liệu, độ trễ và thời điểm chốt.
-4. Chống cấp badge/điểm trùng lặp bằng idempotency.
-5. Lưu audit log cho tra cứu, tính điều kiện và cấp thưởng.
-6. Kiểm thử bảo mật, phân quyền, tải và accessibility.
-7. Phê duyệt artwork và quyền công khai tài sản thương hiệu.
-
-## Bảo mật repository public
-
-Không commit:
-- API key, token, mật khẩu, file .env hoặc thông tin đăng nhập.
-- Sale Code thật, mã nhân viên hoặc dữ liệu định danh CBNV.
-- Số dư, lịch sử giao dịch, dữ liệu tài khoản/thẻ hoặc dữ liệu khách hàng.
-- Tài liệu nội bộ và artwork chưa được phép công khai.
-
-Nếu secret đã được commit, cần thu hồi/rotate ngay. Xóa file trong commit mới không xóa secret khỏi lịch sử Git.
-
----
-
-**Disclaimer:** Đây là bản dựng demo được tái tạo từ đặc tả, không phải source code gốc hoặc hệ thống chính thức của OCB.
+Responsive QA: Chromium iframe viewports at 360px and 768px confirmed document scrollWidth equals clientWidth; only the badge viewport scrolls horizontally. Desktop gallery measured five equal columns and exactly ten fully visible cards. Pending sample correctly remains non-shareable. START D filter shows not applicable empty state. Board viewer loads full 1448px source. Safari/iOS and Edge were not run in this environment.
