@@ -3,13 +3,12 @@
 **Bàn giao coding agent: mã nguồn gốc của Site tĩnh v23** (commit nguồn `901049edc9de8d380791f7222ad01a22a6b3ce57`). Nhánh này độc lập với bản React demo trên `main`. Trên nhánh này, `dist/` chính là mã frontend chỉnh trực tiếp, không phải thư mục build có thể xóa. Không cần `npm install`.
 
 ```sh
-python3 scripts/fetch-assets.py
 node --test tests/*.test.mjs visual-demo.test.mjs
 node --check dist/app.js
 python3 -m http.server 8000 --directory dist
 ```
 
-Mở http://localhost:8000 và dùng `OCB001`. Script tải đúng 78 ảnh raster từ Site công khai và đối chiếu SHA-256. Sáu SVG nằm sẵn trong Git. Nếu ảnh trên Site đã đổi, dùng ZIP offline v23 do chủ dự án cung cấp; ZIP chứa toàn bộ ảnh nên không cần tải lại. Không cần thông tin đăng nhập để chạy local. Định danh triển khai của ChatGPT Sites và tài liệu nội bộ không nằm trong nhánh public.
+Mở http://localhost:8000 và dùng `OCB001`. Toàn bộ 84 asset của Site v23 đã có trong `dist/assets/`; không cần tải ảnh từ Site. Chạy `python3 scripts/fetch-assets.py` nếu muốn đối chiếu SHA-256 của 78 ảnh raster. Xem [4 ấn phẩm truyền thông](assets/campaign/README.md) lưu riêng, không dùng làm dữ liệu cho Site. Không cần thông tin đăng nhập để chạy local. Định danh triển khai của ChatGPT Sites và tài liệu nội bộ không nằm trong nhánh public.
 Triển khai tĩnh từ `dist`. Ba mã thử là OCB001, OCB002, OCB003.
 Ảnh WebP được chuyển từ bảy JPEG đã cung cấp, với phần nền trắng ngoài viền được tách. Biểu tượng khóa chung là SVG. Chưa có file mascot độc lập, logo rời hoặc phim intro.
 Bản demo chứa duy nhất dữ liệu giả và ảnh demo. Không đưa dữ liệu nhân viên vào mã nguồn. Khi chuyển production, triển khai OCB SSO, kiểm tra quyền từng yêu cầu ở máy chủ, cấp URL riêng tư cho artwork, bổ sung nhập liệu có kiểm duyệt và dịch vụ kết xuất H.264.
