@@ -47,9 +47,11 @@ async function main() {
   const args = process.argv.slice(2);
   for (let i = 0; i < args.length; i += 1) {
     if (args[i] === '--help' || args[i] === '-h') {
-      console.log('Usage: node scripts/serve.mjs [--host 127.0.0.1] [--port 5173] [--dir dist]');
+      console.log('Usage: node scripts/serve.mjs [--host 127.0.0.1] [--port 5173] [--dir dist] [--strictPort]');
       return;
     }
+    // Managed preview passes this flag. This server already fails on a busy port.
+    if (args[i] === '--strictPort') continue;
     const name = args[i].slice(2);
     if (!args[i].startsWith('--') || !Object.hasOwn(options, name)) {
       throw new Error(`Unknown option: ${args[i]}`);
